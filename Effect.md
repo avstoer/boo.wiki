@@ -10,9 +10,9 @@ base weapon class : res://Scenes/Effect.tscn
 - Right Click on the Root Node and Extend Script 
 - Make a Function `func _setup(_config:Dictionary):`
 
-\_config is a Dictionary that Contains Your Effect Settings, You Can Use Any Keys You Like, Just Make Sure When You Use It, Name Those Keys Exactly as in Here
+`_config` is a Dictionary that Contains Your Effect Settings, You Can Use Any Keys You Like, Just Make Sure When You Use It, Name Those Keys Exactly as in Here
 
-applyee (currently) References to the Zomber Instance, or Any Enemy, Use `applyee.hurt()` or Other Stuff to Make the Effect
+`applyee` (currently) References to the Zomber Instance, or Any Enemy, Use `applyee.hurt()` or Other Stuff to Make the Effect
 
 It *Should* Reference to Any Entity Including Player
 
