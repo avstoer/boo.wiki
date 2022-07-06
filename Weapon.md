@@ -2,6 +2,7 @@ base weapon class : res://Scenes/Weapon.tscn
 
 *see res://Scenes/Weapons/Dao.tscn for reference*
 
+```
 WeaponName
 
 \-Pivot <- animate this guy when doing transformations
@@ -13,6 +14,7 @@ WeaponName
 \-\-\-put a collision shape here
 
 \-AnimationPlayer
+```
 
 # Create a New Weapon by :
 - Go to Scene/New Inherited Scene...
