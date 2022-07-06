@@ -23,7 +23,7 @@ WeaponName
 (`active` variable will be used when the Weapon Manager system is done)
 
 - Go to Inspector Tab on the Right and Create New Resource (left most button)
-- Select "WeaponAttribute" *see WeaponAttribute on what the variables mean
+- Select "WeaponAttribute" *see [[Weapon Attribute|Weapon Attribute]] on what the variables mean
 - When That's Done, Save it as "*YourWeapon*_Attribute" in the res://Scenes/Weapons/ Folder
 - Go Back to Your Weapon Scene, at The Root Node of Your Weapon, Drag YourWeapon_Attribute.tres to the "Attribute" on Inspect Tab
 - Add CollisionShape2D to HurtArea
